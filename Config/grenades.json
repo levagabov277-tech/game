@@ -1,0 +1,7 @@
+{
+  "Grenades": [
+    { "Id": "he", "DisplayName": "HE Grenade", "Damage": 98, "FuseSeconds": 1.8 },
+    { "Id": "flash", "DisplayName": "Flashbang", "BlindDurationSeconds": 2.2, "FuseSeconds": 1.6 },
+    { "Id": "smoke", "DisplayName": "Smoke Grenade", "DurationSeconds": 18.0, "FuseSeconds": 1.5 }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "Modes": [
+    {
+      "Id": "bomb_defusal",
+      "DisplayName": "Bomb Defusal",
+      "RoundTimeSeconds": 115,
+      "MaxRounds": 24
+    },
+    {
+      "Id": "team_deathmatch",
+      "DisplayName": "Team Deathmatch",
+      "RoundTimeSeconds": 600,
+      "MaxRounds": 1
+    }
+  ]
+}
