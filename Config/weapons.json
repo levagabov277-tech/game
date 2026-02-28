@@ -1,0 +1,18 @@
+{
+  "Weapons": [
+    {
+      "Id": "ak47",
+      "DisplayName": "AK-47",
+      "Damage": 36,
+      "FireRate": 10.0,
+      "MagazineSize": 30
+    },
+    {
+      "Id": "m4a1",
+      "DisplayName": "M4A1-S",
+      "Damage": 33,
+      "FireRate": 9.5,
+      "MagazineSize": 25
+    }
+  ]
+}
